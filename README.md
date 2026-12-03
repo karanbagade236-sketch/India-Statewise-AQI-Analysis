@@ -118,7 +118,7 @@ The map uses different colours to represent AQI levels across Indian states.
 - Red represents relatively higher AQI.
 - Grey represents states with no available AQI data.
 
-![India State-wise AQI Map]\(aqi_map.png\)
+![India State-wise AQI Map]\(aqi_map.jpg\)
 
 ## 💡 Key Learning Outcomes
 
